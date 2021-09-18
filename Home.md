@@ -1,4 +1,4 @@
-# WHAT IS JDBC?
+# JDBC에 대한 공부를 통해,
 
 JDBC를 통해, 단순히 JAVA DATABASE CONNECTIVITY라는 용도를 넘어,
 
